@@ -51,6 +51,8 @@ task fastqc_task {
         #task outputs
         File r1_fastqc = "fastqc_out/~{base_r1}_fastqc.html"
         File r2_fastqc = "fastqc_out/~{base_r2}_fastqc.html"
+        File r1_fastq_zip = "fastqc_out/~{base_r1}_fastqc.zip"
+        File r2_fastq_zip = "fastqc_out/~{base_r2}_fastqc.zip"
         String r1_read_count = read_string("TOTAL_R1_READS")
         String r1_no_bases = read_string("R1_NO_BASES")
         String r2_read_count = read_string("TOTAL_R2_READS")

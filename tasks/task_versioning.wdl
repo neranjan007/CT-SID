@@ -11,7 +11,7 @@ task version_capture {
     volatile: true
   }
   command {
-    WF_Version="CT-SID v1.0.0"
+    WF_Version="CT-SID v2.0.0"
     ~{default='' 'export TZ=' + timezone}
     date +"%Y-%m-%d" > TODAY
     echo "$WF_Version" > WF_VERSION
