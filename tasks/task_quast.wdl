@@ -41,6 +41,12 @@ task quast_task{
                         gc_percent.write(line[1])       
 
         CODE
+
+        for f in *_report.tsv; do
+            sample_id=$(basename "$f" _report.tsv)
+            sed -i "1s/\<scaffolds\>/$sample_id/" "$f"
+        done
+
     >>>
 
     output {
